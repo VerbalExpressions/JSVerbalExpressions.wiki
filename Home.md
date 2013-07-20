@@ -18,4 +18,4 @@ var myExpression = VerEx();
 * .then( value )
 
 ### Other
-* [.add( expression )]
+* [.add( expression )](.add(-expression-\))
