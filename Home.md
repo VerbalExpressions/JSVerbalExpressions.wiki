@@ -12,10 +12,31 @@ var myExpression = VerEx();
 ##API 
 
 ### Modifiers
+* .anything()
+* .anythingBut( value )
 * [.endOfLine()](wiki/.endOfLine(\))
 * [.find( value )](wiki/.find(-value-\))
+* .maybe()
 * [.startOfLine()](wiki/.startOfLine(\))
 * [.then( value )](wiki/.then(-value-\))
 
+### Special characters and groups
+* .any( value )
+* .anyOf( value )
+* .br()
+* .lineBreak()
+* .range( from, to )
+* .tab()
+* .word()
+
+### Modifiers
+* .withAnyCase()
+* .stopAtFirst()
+* .searhOneLine()
+
+### Functions
+* .replace( source, value )
+
 ### Other
 * [.add( expression )](wiki/.add(-expression-\))
+* .multiple( value )
