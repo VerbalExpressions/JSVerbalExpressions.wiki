@@ -12,10 +12,10 @@ var myExpression = VerEx();
 ##API 
 
 ### Modifiers
-* .endOfLine()
-* .find( value )
-* .startOfLine()
-* .then( value )
+* [.endOfLine()](wiki/.endOfLine(\))
+* [.find( value )](wiki/.find(-value-\))
+* [.startOfLine()](wiki/.startOfLine(\))
+* [.then( value )](wiki/.then(-value-\))
 
 ### Other
 * [.add( expression )](wiki/.add(-expression-\))
