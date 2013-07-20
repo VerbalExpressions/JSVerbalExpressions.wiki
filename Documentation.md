@@ -1,4 +1,4 @@
-h1. What is Verbal Expresstions?
+## What is Verbal Expresstions?
 Verbal Expressions is a small JavaScript library that allows you to write _regular expressions_ in natural language.
 
 # API
