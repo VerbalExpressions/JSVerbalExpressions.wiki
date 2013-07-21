@@ -40,3 +40,4 @@ var myExpression = VerEx();
 ### Other
 * [.add( expression )](wiki/.add(-expression-\))
 * .multiple( value )
+* [.or()](wiki/.or(\))
