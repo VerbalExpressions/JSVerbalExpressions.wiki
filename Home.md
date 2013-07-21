@@ -32,7 +32,7 @@ var myExpression = VerEx();
 ### Modifiers
 * .withAnyCase()
 * .stopAtFirst()
-* .searhOneLine()
+* .searchOneLine()
 
 ### Functions
 * .replace( source, value )
