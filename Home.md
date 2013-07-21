@@ -16,7 +16,7 @@ var myExpression = VerEx();
 * .anythingBut( value )
 * [.endOfLine()](wiki/.endOfLine(\))
 * [.find( value )](wiki/.find(-value-\))
-* [.maybe( value )](wiki/.maybe(-value-\));
+* [.maybe( value )](wiki/.maybe(-value-\))
 * [.startOfLine()](wiki/.startOfLine(\))
 * [.then( value )](wiki/.then(-value-\))
 
