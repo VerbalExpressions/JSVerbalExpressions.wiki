@@ -23,8 +23,8 @@ var myExpression = VerEx();
 ### Special characters and groups
 * .any( value )
 * .anyOf( value )
-* .br()
-* .lineBreak()
+* [.br()](wiki/.br(\))
+* [.lineBreak()](wiki/.lineBreak(\))
 * .range( from, to )
 * .tab()
 * .word()
