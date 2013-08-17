@@ -25,9 +25,9 @@ var myExpression = VerEx();
 * .anyOf( value )
 * [.br()](wiki/.br(\))
 * [.lineBreak()](wiki/.lineBreak(\))
-* .range( from, to )
-* .tab()
-* .word()
+* [.range( from, to)](wiki/.range(\))
+* [.tab()](wiki/.tab(\))
+* [.word()](wiki/.word(\))
 
 ### Modifiers
 * .withAnyCase()
