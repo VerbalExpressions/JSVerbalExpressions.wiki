@@ -2,7 +2,7 @@ Here you can find the API documentation for Verbal Expressions
 
 ## What is Verbal Expressions?
 Verbal Expressions is a small JavaScript library that allows you to write _regular expressions_ in natural language.
-[Cars](http://snapclub2014.github.io/)
+
 ## Basic usage
 Basic usage of Verbal Expressions is through a singleton, called `VerEx()`, that creates a new expression for you:
 ```javascript
