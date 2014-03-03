@@ -14,20 +14,20 @@ var myExpression = VerEx();
 ### Modifiers
 * .anything()
 * .anythingBut( value )
-* [.endOfLine()](wiki/.endOfLine(\))
-* [.find( value )](wiki/.find(-value-\))
-* [.maybe( value )](wiki/.maybe(-value-\))
-* [.startOfLine()](wiki/.startOfLine(\))
-* [.then( value )](wiki/.then(-value-\))
+* [.endOfLine()](wiki/.endOfLine())
+* [.find( value )](wiki/.find(-value-))
+* [.maybe( value )](wiki/.maybe(-value-))
+* [.startOfLine()](wiki/.startOfLine())
+* [.then( value )](wiki/.then(-value-))
 
 ### Special characters and groups
 * .any( value )
 * .anyOf( value )
-* [.br()](wiki/.br(\))
-* [.lineBreak()](wiki/.lineBreak(\))
-* [.range( from, to)](wiki/.range(\))
-* [.tab()](wiki/.tab(\))
-* [.word()](wiki/.word(\))
+* [.br()](wiki/.br())
+* [.lineBreak()](wiki/.lineBreak())
+* [.range( from, to)](wiki/.range())
+* [.tab()](wiki/.tab())
+* [.word()](wiki/.word())
 
 ### Modifiers
 * .withAnyCase()
@@ -38,6 +38,6 @@ var myExpression = VerEx();
 * .replace( source, value )
 
 ### Other
-* [.add( expression )](wiki/.add(-expression-\))
+* [.add( expression )](wiki/.add(-expression-))
 * .multiple( value )
-* [.or()](wiki/.or(\))
+* [.or()](wiki/.or())
