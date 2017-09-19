@@ -9,7 +9,7 @@ Basic usage of Verbal Expressions is through a singleton, called `VerEx()`, that
 var myExpression = VerEx();
 ```
 
-##API 
+## API 
 
 ### Modifiers
 * .anything()
